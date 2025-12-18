@@ -1,0 +1,10 @@
+{
+  "type": "record",
+  "name": "AssemblyEvent",
+  "namespace": "com.rija.kafkaapp.supplychain",
+  "fields": [
+    { "name": "bike_id", "type": "string" },
+    { "name": "timestamp", "type": "string" },
+    { "name": "status", "type": "string" }
+  ]
+}

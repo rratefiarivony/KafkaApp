@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "PartEvent",
+  "namespace": "com.rija.kafkaapp.supplychain",
+  "fields": [
+    { "name": "bike_id", "type": "string" },
+    { "name": "timestamp", "type": "string" }
+  ]
+}

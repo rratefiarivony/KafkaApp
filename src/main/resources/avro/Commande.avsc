@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "Commande",
+  "namespace": "com.rija.kafkaapp.model",
+  "fields": [
+    {"name": "idCommande", "type": "string"},
+    {"name": "idClient", "type": "string"},
+    {"name": "article", "type": "string"},
+    {"name": "quantite", "type": "int"},
+    {"name": "prix", "type": "double"},
+    {"name": "total", "type": "double"}
+  ]
+}
